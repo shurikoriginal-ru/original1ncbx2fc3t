@@ -11,16 +11,16 @@
                     <key>kind</key>
                     <string>software-package</string>
                     <key>url</key>
-                    <string>https://github.com/shurikoriginal-ru/shurikApp/releases/download/apps/SplitActivities.28052025.3.ipa</string>
+                    <string>https://github.com/shurikoriginal-ru/original1ncbx2fc3tee4x5/releases/download/apps/Alfa-Bank.Arena._1.2.0.ipa</string>
                 </dict>
             </array>
             <key>metadata</key>
             <dict>
                 <key>bundle-identifier</key>
-                <string>com.splitactivities.app</string>
+                <string>com.aarena.app</string>
                 
                 <key>bundle-version</key>
-                <string>28052025.3</string>
+                <string>1.2.0</string>
                 
                 <key>kind</key>
                 <string>software</string>
